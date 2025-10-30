@@ -1,0 +1,37 @@
+{
+  "title": "Short & Sweet Demo",
+  "backgroundMusic": "assets/sounds/music7.mp3",
+  "scenes": [
+    {
+      "video": "assets/clips/clip6.mov",
+      "text": "Quick Demo! ⚡",
+      "textPosition": "center",
+      "textEffect": "pop-in",
+      "sound": "assets/sounds/music8.mp3",
+      "duration": 3,
+      "transition": "fade"
+    },
+    {
+      "video": "assets/clips/clip7.mov",
+      "text": "Amazing Content! 🔥",
+      "textPosition": "bottom",
+      "textEffect": "bounce",
+      "sound": "assets/sounds/music9.mp3",
+      "duration": 3,
+      "transition": "fade"
+    },
+    {
+      "video": "assets/clips/clip8.mov",
+      "text": "Follow for More! 🎯",
+      "textPosition": "top",
+      "textEffect": "shake",
+      "sound": "assets/sounds/music10.mp3",
+      "duration": 3
+    }
+  ],
+  "output": {
+    "size": "1080x1920",
+    "fps": 30,
+    "format": "mp4"
+  }
+}

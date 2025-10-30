@@ -1,0 +1,46 @@
+{
+  "title": "Toilet Drop - Epic Fail Compilation",
+  "scenes": [
+    {
+      "image": "assets/images/level1_bg.png",
+      "text": "Level 1 looked easy... 💩",
+      "textPosition": "bottom",
+      "textEffect": "fade-in",
+      "voiceover": "Level one looked so easy at first",
+      "duration": 4,
+      "transition": "fade"
+    },
+    {
+      "image": "assets/images/level2_bg.png",
+      "text": "But gravity had other plans 🚽",
+      "textPosition": "center",
+      "textEffect": "shake",
+      "voiceover": "But then gravity decided to have some fun",
+      "duration": 4,
+      "transition": "slide-left"
+    },
+    {
+      "image": "assets/images/fail_moment.png",
+      "text": "EPIC FAIL! 💥",
+      "textPosition": "top",
+      "textEffect": "bounce",
+      "voiceover": "And that's when everything went wrong!",
+      "duration": 3,
+      "transition": "zoom"
+    },
+    {
+      "image": "assets/images/endcard.png",
+      "text": "Play Toilet Drop now! 💩🚀",
+      "textPosition": "bottom",
+      "textEffect": "pop-in",
+      "voiceover": "Download Toilet Drop and try it yourself!",
+      "duration": 3
+    }
+  ],
+  "output": {
+    "size": "1080x1920",
+    "fps": 60,
+    "format": "mp4",
+    "audioMix": "normalize"
+  }
+}

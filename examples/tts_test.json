@@ -1,0 +1,36 @@
+{
+  "title": "TTS Test Video",
+  "scenes": [
+    {
+      "image": "assets/images/test_image1.png",
+      "text": "Welcome! 🎉",
+      "textPosition": "center",
+      "textEffect": "fade-in",
+      "voiceover": "Welcome to our amazing TikTok video generator!",
+      "duration": 4,
+      "transition": "fade"
+    },
+    {
+      "image": "assets/images/test_image2.png", 
+      "text": "Voice Test! 🔊",
+      "textPosition": "bottom",
+      "textEffect": "bounce",
+      "voiceover": "This is a test of the text to speech functionality.",
+      "duration": 4,
+      "transition": "fade"
+    },
+    {
+      "image": "assets/images/test_image3.png",
+      "text": "The End! 🎬",
+      "textPosition": "top",
+      "textEffect": "pop-in",
+      "voiceover": "Thanks for watching our demonstration!",
+      "duration": 3
+    }
+  ],
+  "output": {
+    "size": "1080x1920", 
+    "fps": 30,
+    "format": "mp4"
+  }
+}

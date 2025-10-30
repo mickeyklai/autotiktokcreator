@@ -1,0 +1,61 @@
+{
+  "title": "Complete Feature Demo with Real Assets",
+  "backgroundMusic": "assets/sounds/music1.mp3",
+  "scenes": [
+    {
+      "video": "assets/clips/clip1.mov",
+      "text": "Scene 1: Epic Start! 🌟",
+      "textPosition": "bottom",
+      "textEffect": "fade-in",
+      "sound": "assets/sounds/music2.mp3",
+      "voiceover": "This is the first scene with a fade in text effect",
+      "duration": 4,
+      "transition": "fade"
+    },
+    {
+      "video": "assets/clips/clip2.mov",
+      "text": "Scene 2: Shake It! 📳",
+      "textPosition": "center", 
+      "textEffect": "shake",
+      "sound": "assets/sounds/music3.mp3",
+      "voiceover": "Now we have a shaking text effect",
+      "duration": 4,
+      "transition": "slide-left"
+    },
+    {
+      "video": "assets/clips/clip3.mov",
+      "text": "Scene 3: Bounce Time! ⚡",
+      "textPosition": "top",
+      "textEffect": "bounce",
+      "sound": "assets/sounds/music4.mp3",
+      "voiceover": "This text is bouncing up and down",
+      "duration": 4,
+      "transition": "zoom"
+    },
+    {
+      "video": "assets/clips/clip4.mov",
+      "text": "Scene 4: Pop Magic! 🎯",
+      "textPosition": "center",
+      "textEffect": "pop-in",
+      "sound": "assets/sounds/music5.mp3",
+      "voiceover": "Watch this text pop into view",
+      "duration": 4,
+      "transition": "wipe"
+    },
+    {
+      "video": "assets/clips/clip5.mov",
+      "text": "Amazing Finale! 🎉✨🚀",
+      "textPosition": "bottom",
+      "textEffect": "zoom-in",
+      "sound": "assets/sounds/music6.mp3",
+      "voiceover": "Thanks for watching our complete demo video!",
+      "duration": 5
+    }
+  ],
+  "output": {
+    "size": "1080x1920",
+    "fps": 60,
+    "format": "mp4",
+    "audioMix": "normalize"
+  }
+}

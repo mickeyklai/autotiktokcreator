@@ -1,0 +1,33 @@
+{
+  "title": "Simple Test Video",
+  "scenes": [
+    {
+      "image": "assets/images/test_image1.png",
+      "text": "Welcome to TikTok! 🎉",
+      "textPosition": "center",
+      "textEffect": "fade-in",
+      "duration": 3,
+      "transition": "fade"
+    },
+    {
+      "image": "assets/images/test_image2.png", 
+      "text": "This is scene 2! ✨",
+      "textPosition": "bottom",
+      "textEffect": "bounce",
+      "duration": 3,
+      "transition": "slide-left"
+    },
+    {
+      "image": "assets/images/test_image3.png",
+      "text": "The End! 🎬",
+      "textPosition": "top",
+      "textEffect": "pop-in",
+      "duration": 2
+    }
+  ],
+  "output": {
+    "size": "1080x1920", 
+    "fps": 30,
+    "format": "mp4"
+  }
+}
